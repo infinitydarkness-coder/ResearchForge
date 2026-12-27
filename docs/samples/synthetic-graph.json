@@ -1,0 +1,637 @@
+{
+  "title": "Synthetic demo · Can urban shade reduce heat exposure?",
+  "origin": "Synthetic demonstration (unverified)",
+  "nodes": [
+    {
+      "id": "topic-ba584bfd6c315792fb06",
+      "kind": "topic",
+      "title": "Synthetic demo · Can urban shade reduce heat exposure?",
+      "description": "Research question · Synthetic demonstration (unverified)",
+      "status": "",
+      "refs": [],
+      "evidence": [],
+      "question": ""
+    },
+    {
+      "id": "paper-c14ee6c9ecefeabecfec",
+      "kind": "paper",
+      "title": "Canopy simulation",
+      "description": "Preprint",
+      "status": "",
+      "refs": [
+        1
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "text": "Source type: Preprint",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Authors: Synthetic team A",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Published: 2023",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Methodology: Thermal simulation",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Dataset: Model grid A",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Metric: Surface temperature",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Results: The test canopy reduced surface temperature by 3 °C",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "The simulated park stayed cooler after sunset",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 1,
+          "text": "Limitations: Our study was limited to one neighborhood.",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "author-11209144c7ce206918b8",
+      "kind": "author",
+      "title": "Synthetic team A",
+      "description": "Byline from extracted text",
+      "status": "",
+      "refs": [
+        1
+      ],
+      "evidence": [],
+      "question": ""
+    },
+    {
+      "id": "paper-b96f33dcc3b0c96ace3e",
+      "kind": "paper",
+      "title": "Field pilot",
+      "description": "Academic paper",
+      "status": "",
+      "refs": [
+        2
+      ],
+      "evidence": [
+        {
+          "number": 2,
+          "text": "Source type: Academic paper",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "Authors: Synthetic team B",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "Published: 2024-05-12",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "Methodology: Field sensors",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "Dataset: Test block B",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "Metric: Surface temperature",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "Results: The test canopy reduced surface temperature by 1 °C",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 2,
+          "text": "The field pilot measured wind speed",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "author-4e192baf4358785da0d4",
+      "kind": "author",
+      "title": "Synthetic team B",
+      "description": "Byline from extracted text",
+      "status": "",
+      "refs": [
+        2
+      ],
+      "evidence": [],
+      "question": ""
+    },
+    {
+      "id": "web-7dd537bc582b203ef60d",
+      "kind": "web",
+      "title": "Park monitoring notes",
+      "description": "Source type not reported",
+      "status": "",
+      "refs": [
+        3
+      ],
+      "evidence": [
+        {
+          "number": 3,
+          "text": "Published: 2025",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 3,
+          "text": "Results: The simulated park stayed cooler after sunset",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        },
+        {
+          "number": 3,
+          "text": "Future work: Real-world evaluation across seasons remains open.",
+          "origin": "markdown",
+          "relation": "excerpt",
+          "reason": "Stored passage"
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "finding-082386a5f17182f343e8",
+      "kind": "finding",
+      "title": "The test canopy reduced surface temperature by 3 °C",
+      "description": "1 of 1 clauses matched. 1 opposed.",
+      "status": "Mixed Evidence",
+      "refs": [
+        1,
+        2
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "text": "Results: The test canopy reduced surface temperature by 3 °C",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "The complete clause matches the source text."
+        },
+        {
+          "number": 2,
+          "text": "Results: The test canopy reduced surface temperature by 1 °C",
+          "origin": "markdown",
+          "relation": "opposes",
+          "reason": "The same statement reports a different numerical value."
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "contradiction-c712b6b06b7541b5f340",
+      "kind": "contradiction",
+      "title": "Disputed claim · The test canopy reduced surface temperature by 3 °C",
+      "description": "Context differs (dataset, method). Do not interpret this as a direct contradiction.",
+      "status": "Mixed Evidence",
+      "refs": [
+        1,
+        2
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "text": "Results: The test canopy reduced surface temperature by 3 °C",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "The complete clause matches the source text."
+        },
+        {
+          "number": 2,
+          "text": "Results: The test canopy reduced surface temperature by 1 °C",
+          "origin": "markdown",
+          "relation": "opposes",
+          "reason": "The same statement reports a different numerical value."
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "finding-e79177940b70aea76de9",
+      "kind": "finding",
+      "title": "The simulated park stayed cooler after sunset",
+      "description": "1 of 1 clauses matched. 0 opposed.",
+      "status": "Supported",
+      "refs": [
+        1,
+        3
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "text": "The simulated park stayed cooler after sunset",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "The complete clause matches the source text."
+        },
+        {
+          "number": 3,
+          "text": "Results: The simulated park stayed cooler after sunset",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "The complete clause matches the source text."
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "finding-1a7013e29a94cb2e0162",
+      "kind": "finding",
+      "title": "The field pilot measured wind speed",
+      "description": "1 of 1 clauses matched. 0 opposed.",
+      "status": "Supported",
+      "refs": [
+        2
+      ],
+      "evidence": [
+        {
+          "number": 2,
+          "text": "The field pilot measured wind speed",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "The complete clause matches the source text."
+        }
+      ],
+      "question": ""
+    },
+    {
+      "id": "gap-5714d7cdf3d8b0467c74",
+      "kind": "gap",
+      "title": "Limitations: Our study was limited to one neighborhood.",
+      "description": "Limitations: Our study was limited to one neighborhood. · Author-stated limitation (first-person wording). 1 distinct full-text sources with direct matches. Source independence, completeness and novelty remain unverified.",
+      "status": "Moderate",
+      "refs": [
+        1
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "text": "Limitations: Our study was limited to one neighborhood.",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "Explicit wording on the extracted page."
+        }
+      ],
+      "question": "What evidence would resolve the following open issue — “Our study was limited to one neighborhood”?"
+    },
+    {
+      "id": "direction-88f77d67c801520c0ee1",
+      "kind": "direction",
+      "title": "Specify observations that would distinguish competing explanations.",
+      "description": "Proposal · Define a measurable outcome and test the question against a baseline.",
+      "status": "",
+      "refs": [
+        1
+      ],
+      "evidence": [],
+      "question": "What evidence would resolve the following open issue — “Our study was limited to one neighborhood”?"
+    },
+    {
+      "id": "gap-9baada7d4dfbb284a5d9",
+      "kind": "gap",
+      "title": "Future work: Real-world evaluation across seasons remains open.",
+      "description": "Future work: Real-world evaluation across seasons remains open. · Explicit source wording. 1 distinct full-text sources with direct matches. Source independence, completeness and novelty remain unverified.",
+      "status": "Moderate",
+      "refs": [
+        3
+      ],
+      "evidence": [
+        {
+          "number": 3,
+          "text": "Future work: Real-world evaluation across seasons remains open.",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "Explicit wording on the extracted page."
+        }
+      ],
+      "question": "Does this result hold under routine field conditions — “Real-world evaluation across seasons remains open”?"
+    },
+    {
+      "id": "direction-a3c938537bffdcf81177",
+      "kind": "direction",
+      "title": "Track performance and failure modes across deployment sites.",
+      "description": "Proposal · Run a prospective field study with a prespecified baseline.",
+      "status": "",
+      "refs": [
+        3
+      ],
+      "evidence": [],
+      "question": "Does this result hold under routine field conditions — “Real-world evaluation across seasons remains open”?"
+    },
+    {
+      "id": "gap-6b2c054a860bb192bd9c",
+      "kind": "gap",
+      "title": "The test canopy reduced surface temperature by 3 °C",
+      "description": "The test canopy reduced surface temperature by 3 °C · Inferred by ResearchForge. 2 distinct full-text sources with direct matches. Source independence, completeness and novelty remain unverified.",
+      "status": "Strong",
+      "refs": [
+        1,
+        2
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "text": "Results: The test canopy reduced surface temperature by 3 °C",
+          "origin": "markdown",
+          "relation": "supports",
+          "reason": "The complete clause matches the source text."
+        },
+        {
+          "number": 2,
+          "text": "Results: The test canopy reduced surface temperature by 1 °C",
+          "origin": "markdown",
+          "relation": "opposes",
+          "reason": "The same statement reports a different numerical value."
+        }
+      ],
+      "question": "Which experimental conditions explain the disagreement over this claim — “The test canopy reduced surface temperature by 3 °C”?"
+    },
+    {
+      "id": "direction-e6e51b37c13f36c90e3d",
+      "kind": "direction",
+      "title": "Isolate one difference at a time and publish a replication protocol.",
+      "description": "Proposal · Replicate the disputed comparison under matched conditions.",
+      "status": "",
+      "refs": [
+        1,
+        2
+      ],
+      "evidence": [],
+      "question": "Which experimental conditions explain the disagreement over this claim — “The test canopy reduced surface temperature by 3 °C”?"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-6edda6c3f5d5189ef35c",
+      "source": "topic-ba584bfd6c315792fb06",
+      "target": "paper-c14ee6c9ecefeabecfec",
+      "relation": "Contains"
+    },
+    {
+      "id": "edge-2d1da1aae8cb5e816f10",
+      "source": "paper-c14ee6c9ecefeabecfec",
+      "target": "author-11209144c7ce206918b8",
+      "relation": "Authored by"
+    },
+    {
+      "id": "edge-c299278424936bc43a84",
+      "source": "topic-ba584bfd6c315792fb06",
+      "target": "paper-b96f33dcc3b0c96ace3e",
+      "relation": "Contains"
+    },
+    {
+      "id": "edge-702ef187c9b52e10c917",
+      "source": "paper-b96f33dcc3b0c96ace3e",
+      "target": "author-4e192baf4358785da0d4",
+      "relation": "Authored by"
+    },
+    {
+      "id": "edge-db194850ceefe1ccae32",
+      "source": "topic-ba584bfd6c315792fb06",
+      "target": "web-7dd537bc582b203ef60d",
+      "relation": "Contains"
+    },
+    {
+      "id": "edge-385c33eb92de7b44b3bb",
+      "source": "paper-c14ee6c9ecefeabecfec",
+      "target": "finding-082386a5f17182f343e8",
+      "relation": "Supports"
+    },
+    {
+      "id": "edge-3c4efe7d17d9ae9a3784",
+      "source": "paper-b96f33dcc3b0c96ace3e",
+      "target": "finding-082386a5f17182f343e8",
+      "relation": "Contradicts"
+    },
+    {
+      "id": "edge-b7f166762cb4549845b5",
+      "source": "contradiction-c712b6b06b7541b5f340",
+      "target": "finding-082386a5f17182f343e8",
+      "relation": "Contradicts"
+    },
+    {
+      "id": "edge-3241927a69124ecd8428",
+      "source": "paper-b96f33dcc3b0c96ace3e",
+      "target": "contradiction-c712b6b06b7541b5f340",
+      "relation": "Provides evidence for"
+    },
+    {
+      "id": "edge-6fbf8cc484e291bc41b4",
+      "source": "paper-c14ee6c9ecefeabecfec",
+      "target": "finding-e79177940b70aea76de9",
+      "relation": "Supports"
+    },
+    {
+      "id": "edge-708a2b6aae26d870e2b8",
+      "source": "web-7dd537bc582b203ef60d",
+      "target": "finding-e79177940b70aea76de9",
+      "relation": "Supports"
+    },
+    {
+      "id": "edge-e6aa415cd7b5ef5ae4be",
+      "source": "paper-b96f33dcc3b0c96ace3e",
+      "target": "finding-1a7013e29a94cb2e0162",
+      "relation": "Supports"
+    },
+    {
+      "id": "edge-3905850cb89af3b10e21",
+      "source": "paper-c14ee6c9ecefeabecfec",
+      "target": "gap-5714d7cdf3d8b0467c74",
+      "relation": "Identifies limitation"
+    },
+    {
+      "id": "edge-b9e2496e227dd91e1ab4",
+      "source": "gap-5714d7cdf3d8b0467c74",
+      "target": "direction-88f77d67c801520c0ee1",
+      "relation": "Proposes research direction"
+    },
+    {
+      "id": "edge-d96ac3ab342b2b5b6a51",
+      "source": "web-7dd537bc582b203ef60d",
+      "target": "gap-9baada7d4dfbb284a5d9",
+      "relation": "Identifies limitation"
+    },
+    {
+      "id": "edge-136467813ea29416bf7f",
+      "source": "gap-9baada7d4dfbb284a5d9",
+      "target": "direction-a3c938537bffdcf81177",
+      "relation": "Proposes research direction"
+    },
+    {
+      "id": "edge-64c0e8d3b6d30a849ee8",
+      "source": "finding-082386a5f17182f343e8",
+      "target": "gap-6b2c054a860bb192bd9c",
+      "relation": "Suggests research gap"
+    },
+    {
+      "id": "edge-08ecc67c18ea43d2f3e5",
+      "source": "paper-c14ee6c9ecefeabecfec",
+      "target": "gap-6b2c054a860bb192bd9c",
+      "relation": "Suggests research gap"
+    },
+    {
+      "id": "edge-742567454d2df5e5d3be",
+      "source": "paper-b96f33dcc3b0c96ace3e",
+      "target": "gap-6b2c054a860bb192bd9c",
+      "relation": "Suggests research gap"
+    },
+    {
+      "id": "edge-b0001e17624e18265ff1",
+      "source": "gap-6b2c054a860bb192bd9c",
+      "target": "direction-e6e51b37c13f36c90e3d",
+      "relation": "Proposes research direction"
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "title": "Canopy simulation",
+      "urls": [
+        "https://example.org/synthetic/1"
+      ],
+      "authors": "Synthetic team A",
+      "published": "2023",
+      "kind": "Preprint",
+      "method": "Thermal simulation",
+      "dataset": "Model grid A",
+      "metric": "Surface temperature",
+      "population": "",
+      "sample": "",
+      "results": "The test canopy reduced surface temperature by 3 °C",
+      "limits": "Our study was limited to one neighborhood"
+    },
+    {
+      "number": 2,
+      "title": "Field pilot",
+      "urls": [
+        "https://example.org/synthetic/2"
+      ],
+      "authors": "Synthetic team B",
+      "published": "2024-05-12",
+      "kind": "Academic paper",
+      "method": "Field sensors",
+      "dataset": "Test block B",
+      "metric": "Surface temperature",
+      "population": "",
+      "sample": "",
+      "results": "The test canopy reduced surface temperature by 1 °C",
+      "limits": ""
+    },
+    {
+      "number": 3,
+      "title": "Park monitoring notes",
+      "urls": [
+        "https://example.org/synthetic/3"
+      ],
+      "authors": "",
+      "published": "2025",
+      "kind": "",
+      "method": "",
+      "dataset": "",
+      "metric": "",
+      "population": "",
+      "sample": "",
+      "results": "The simulated park stayed cooler after sunset",
+      "limits": ""
+    }
+  ],
+  "legend": {
+    "topic": [
+      "Research topic",
+      "#9987ff"
+    ],
+    "paper": [
+      "Research paper",
+      "#69a5ff"
+    ],
+    "web": [
+      "Web source",
+      "#45d9f4"
+    ],
+    "author": [
+      "Author",
+      "#49cabb"
+    ],
+    "finding": [
+      "Research finding",
+      "#69db9b"
+    ],
+    "contradiction": [
+      "Contradiction",
+      "#ff808a"
+    ],
+    "gap": [
+      "Candidate gap",
+      "#c48cff"
+    ],
+    "direction": [
+      "Suggested direction",
+      "#ffbd65"
+    ]
+  }
+}

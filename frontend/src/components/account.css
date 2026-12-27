@@ -1,0 +1,133 @@
+.access {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background:
+    radial-gradient(ellipse at 45% 10%, #1e2244, transparent 62%), #080b16;
+}
+.access section {
+  width: min(435px, 100%);
+  border: 1px solid #323a59;
+  border-radius: 22px;
+  padding: clamp(20px, 5vw, 38px);
+  background: #101426;
+  box-shadow: 0 22px 75px #02030a88;
+  overflow-wrap: anywhere;
+}
+.rf-mark {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 46px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.rf-mark:before {
+  content: "";
+  display: inline-block;
+  background: #9284fa;
+  box-shadow:
+    4px 4px #6954dd,
+    8px 8px #392890;
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  transform: rotate(45deg);
+  margin: 0 8px 6px;
+}
+.access small {
+  font-size: 10px;
+  letter-spacing: 0.17em;
+  color: #75dcf1;
+  font-weight: 600;
+}
+.access h1 {
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  margin-top: 8px;
+}
+.access p {
+  font-size: 14px;
+  color: #b6bed8;
+  margin: 8px 0 22px;
+}
+.access form {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.access label {
+  font-size: 13px;
+  font-weight: 500;
+}
+.access input,
+.access select {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  border: 1px solid #364062;
+  border-radius: 9px;
+  padding: 12px;
+  background: #090e1e;
+}
+.access button:not(.primary) {
+  color: #b6aaff;
+  font-size: 13px;
+  padding: 5px 8px;
+}
+.access button:hover:not(.primary) {
+  color: white;
+  text-decoration: underline;
+}
+.access .primary {
+  width: 100%;
+  min-height: 45px;
+  border-radius: 10px;
+  background: #7155eb;
+  color: white;
+}
+.access [role="alert"] {
+  color: #ffafbc;
+  margin: 0;
+}
+.account-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.prefs {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #030614ce;
+  overflow: auto;
+}
+.prefs section {
+  max-height: 92dvh;
+  overflow: auto;
+}
+[data-theme="contrast"] {
+  --bg: #03040a;
+  --edge: #637194;
+  --muted: #d3daf4;
+  --text: white;
+  --panel: #141b33;
+}
+[data-theme="contrast"] .studio :is(button, select, input, .card) {
+  outline: 1px solid #7684a6;
+  outline-offset: -1px;
+}
+@media (max-width: 560px) {
+  .access {
+    padding: 12px;
+  }
+  .rf-mark {
+    margin-bottom: 25px;
+  }
+  .access input,
+  .access select {
+    font-size: 16px;
+  }
+}

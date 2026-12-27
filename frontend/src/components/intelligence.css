@@ -1,0 +1,434 @@
+.lab {
+  width: min(100%, 1260px);
+  margin: auto;
+  padding: 40px clamp(20px, 4vw, 62px) 90px;
+  animation: appear 0.26s ease-out;
+  overflow-wrap: anywhere;
+}
+@keyframes appear {
+  from {
+    opacity: 0.2;
+    transform: translateY(5px);
+  }
+}
+.labPanel,
+.tableScroll,
+.jobSelect,
+.chartPanel {
+  display: block;
+  background: var(--panel);
+  border: 1px solid #2b304a;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 22px 0;
+}
+.labPanel {
+  min-width: 0;
+}
+.labPanel h3 {
+  font-size: 21px;
+  line-height: 1.35;
+}
+.labPanel h4 {
+  margin: 16px 0 4px;
+  color: #afa4ff;
+}
+.lab p {
+  margin: 6px 0 18px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+.lab select,
+.lab textarea,
+.lab input:not([type="checkbox"]),
+.lab .filters button {
+  width: 100%;
+  display: block;
+  min-width: 0;
+  background: #0a0f20;
+  color: #e2e5fa;
+  border: 1px solid #393e5a;
+  padding: 11px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  text-overflow: ellipsis;
+}
+.lab textarea {
+  min-height: 100px;
+  padding: 16px;
+  font-size: 17px;
+  margin: 18px 0 8px;
+  resize: vertical;
+}
+.lab select:focus,
+.lab textarea:focus,
+.lab input:focus {
+  outline: 1px solid #a998ff;
+}
+.lab label select {
+  margin-top: 8px;
+}
+.lab label:focus-within {
+  outline: none;
+}
+.jobSelect,
+.labPanel label {
+  font-size: 14px;
+  color: #c3c9dc;
+}
+.lab .filters,
+.panelTitle,
+.original,
+.verdict,
+.sourcePick label,
+.lab .filters button,
+.lab .searchBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.panelTitle {
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 570;
+}
+.panelTitle button {
+  padding: 6px;
+  color: var(--lav);
+}
+.filters {
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.filters > * {
+  flex: 1 1 170px;
+  min-width: 0;
+}
+.lab .filters button {
+  flex: 0 0 auto;
+  width: auto;
+}
+.lab [aria-pressed="true"] {
+  color: #c5baff;
+  background: #312956;
+  border-radius: 7px;
+}
+.lab [aria-pressed="true"] svg {
+  fill: #8064ff;
+}
+.searchBox {
+  position: relative;
+}
+.lab .searchBox input:not([type="checkbox"]) {
+  padding-left: 39px;
+}
+.searchBox svg {
+  position: absolute;
+  left: 12px;
+}
+.sourcePick {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 10px;
+  max-height: 310px;
+  overflow: auto;
+  padding: 2px;
+}
+.sourcePick label {
+  padding: 12px;
+  background: #151a30;
+  border-radius: 10px;
+  border: 1px solid #303650;
+  cursor: pointer;
+}
+.sourcePick label:has(:checked) {
+  background: #232045;
+  border-color: #8c78ff;
+  color: white;
+}
+.sourcePick input {
+  accent-color: #8970ff;
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.labPanel .primary {
+  margin-top: 20px;
+}
+.lab details {
+  margin: 20px 0;
+  padding: 14px 0;
+  border-block: 1px solid var(--edge);
+}
+.lab summary {
+  cursor: pointer;
+  color: var(--lav);
+}
+.tableScroll {
+  overflow: auto;
+  padding: 0;
+  max-height: 68dvh;
+}
+.lab table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+}
+.lab td,
+.lab th {
+  padding: 16px;
+  min-width: 205px;
+  max-width: 330px;
+  border-bottom: 1px solid var(--edge);
+  border-right: 1px solid var(--edge);
+  font-weight: 450;
+}
+.lab th {
+  position: sticky;
+  left: 0;
+  background: #171c31;
+  z-index: 1;
+}
+.lab thead th {
+  top: 0;
+  left: auto;
+  background: #202440;
+  z-index: 2;
+  font-weight: 600;
+}
+.lab thead th:first-child {
+  left: 0;
+  z-index: 3;
+}
+.lab td button {
+  width: 100%;
+  text-align: left;
+  color: #d0d6ed;
+}
+.lab td:has(button):hover {
+  background: #272643;
+}
+.different td {
+  background: #27214677;
+}
+.different th {
+  box-shadow: inset 3px 0 #b497ff;
+}
+.original {
+  color: var(--lav);
+  font-weight: 500;
+  gap: 6px;
+}
+.lab blockquote .original {
+  margin-top: 10px;
+}
+.verdict {
+  display: inline-flex;
+  font-size: 13px;
+  gap: 6px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  font-weight: 550;
+}
+.tone0 {
+  color: #5be0b7;
+}
+.tone1 {
+  color: #ffce76;
+}
+.tone2 {
+  color: #ff929b;
+}
+.tone3 {
+  color: #c3a1ff;
+}
+.tone4 {
+  color: #bec5d9;
+}
+.caution {
+  border-left: 3px solid #ecb755;
+  background: #2a2330;
+  padding: 15px;
+  border-radius: 5px;
+  color: #f9d598;
+}
+.evidenceDialog {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(470px, 100vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  overflow: auto;
+  background: #101527;
+  color: #ebeeff;
+  border-left: 1px solid #3e4563;
+  padding: 26px;
+  overflow-wrap: anywhere;
+  animation: appear 0.2s ease;
+}
+.evidenceDialog::backdrop {
+  background: #030516b5;
+}
+.evidenceDialog .original {
+  margin: 10px 0 20px;
+}
+.evidenceDialog .panelTitle {
+  position: sticky;
+  top: -26px;
+  background: #101527;
+  padding-block: 12px;
+}
+.lab blockquote {
+  white-space: pre-wrap;
+}
+@media (max-width: 640px) {
+  .lab {
+    padding: 23px 14px 72px;
+  }
+  .labPanel,
+  .jobSelect,
+  .chartPanel {
+    padding: 15px;
+  }
+  .lab th:first-child {
+    min-width: 120px;
+    max-width: 132px;
+    font-size: 12px;
+  }
+  .lab td,
+  .lab th {
+    padding: 11px;
+    min-width: 190px;
+  }
+  .lab select,
+  .lab textarea,
+  .lab input:not([type="checkbox"]) {
+    font-size: 16px;
+  }
+  .lab .filters > * {
+    flex-basis: 100%;
+  }
+  .labPanel h3 {
+    font-size: 18px;
+  }
+  .lab h1 {
+    font-size: 25px;
+  }
+  .lab td button {
+    min-height: 38px;
+  }
+  .lab .filters button {
+    width: 100%;
+  }
+}
+.totals,
+.coverage {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.totals > div {
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 13px;
+  padding: 16px;
+}
+.totals b {
+  font-size: 28px;
+  font-weight: 550;
+}
+.coverage {
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.coverage > div {
+  min-width: 0;
+}
+.coverage button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 13px;
+  text-align: left;
+}
+.coverage button b {
+  margin-left: auto;
+}
+.coverage i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.ring {
+  position: relative;
+  height: 230px;
+}
+.ring > div:last-child {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+.ring strong {
+  font-size: 29px;
+  font-weight: 600;
+}
+.lab .chartPanel select {
+  width: auto;
+}
+.milestones {
+  border-left: 1px solid #5b5198;
+  margin: 26px 8px;
+  padding-left: 24px;
+}
+.milestones button {
+  display: block;
+  width: 100%;
+  position: relative;
+  text-align: left;
+  background: var(--panel);
+  padding: 18px;
+  border: 1px solid var(--edge);
+  margin-bottom: 16px;
+  border-radius: 12px;
+}
+.milestones button:before {
+  position: absolute;
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #9b89ff;
+  left: -31px;
+  top: 24px;
+  box-shadow: 0 0 0 5px #29224b;
+}
+.milestones time {
+  color: var(--lav);
+  font-size: 14px;
+}
+.milestones strong,
+.milestones span {
+  display: block;
+  margin: 7px 0;
+}
+.milestones button:hover {
+  border-color: #8978e2;
+}
+@media (max-width: 760px) {
+  .totals {
+    grid-template-columns: 1fr 1fr;
+  }
+  .coverage {
+    grid-template-columns: 1fr;
+  }
+}

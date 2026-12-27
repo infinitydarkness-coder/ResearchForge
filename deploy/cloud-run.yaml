@@ -1,0 +1,41 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: researchforge-api
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/maxScale: "1"
+        autoscaling.knative.dev/minScale: "0"
+    spec:
+      containerConcurrency: 8
+      timeoutSeconds: 120
+      containers:
+        - image: asia-south1-docker.pkg.dev/PROJECT_ID/researchforge/api:RELEASE
+          ports:
+            - containerPort: 8080
+          env:
+            - name: RESEARCHFORGE_AUTH_MODE
+              value: supabase
+            - name: YOU_PAID_ENABLED
+              value: "false"
+            - name: SUPABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: rf-supabase-url
+                  key: latest
+            - name: SUPABASE_PUBLISHABLE_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rf-publishable-key
+                  key: latest
+            - name: RF_WORKER_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rf-worker-key
+                  key: latest
+          startupProbe:
+            httpGet:
+              path: /api/health
+              port: 8080
